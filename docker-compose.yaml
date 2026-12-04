@@ -1,0 +1,13 @@
+services:
+  expedia-reviews-scraper:
+    build: .
+    restart: unless-stopped
+    shm_size: "1gb"
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # Optional. From a home connection, leave it unset. On a server, set a datacenter proxy:
+      # an ISP proxy (a datacenter address on a home internet line) works best, because Expedia
+      # turns away most cloud server addresses.
+      # - EXPEDIA_REVIEWS_PROXY=http://user:pass@host:port

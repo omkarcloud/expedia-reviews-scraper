@@ -1,0 +1,338 @@
+{
+ "q": "Las Vegas",
+ "rid": "1ac3a14d-cd07-4530-810b-6fe53363e5b6",
+ "rc": "OK",
+ "sr": [
+  {
+   "@type": "gaiaRegionResult",
+   "index": "0",
+   "gaiaId": "800045",
+   "type": "NEIGHBORHOOD",
+   "regionNames": {
+    "fullName": "Las Vegas Strip, Las Vegas, Nevada, United States of America",
+    "shortName": "Las Vegas Strip",
+    "displayName": "<B>Las</B> <B>Vegas</B> Strip, <B>Las</B> <B>Vegas</B>, Nevada, United States of America",
+    "lastSearchName": "Las Vegas Strip"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "800045"
+   },
+   "coordinates": {
+    "lat": "36.114708",
+    "long": "-115.172852"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LAS",
+     "airportId": "6139100",
+     "metrocode": "LAS",
+     "multicity": "178276"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "1",
+   "gaiaId": "5456204",
+   "type": "AIRPORT",
+   "regionNames": {
+    "fullName": "Las Vegas, NV, United States of America (LAS-Harry Reid Intl.)",
+    "shortName": "Las Vegas, NV (LAS-Harry Reid Intl.)",
+    "displayName": "<B>Las</B> <B>Vegas</B>, NV, United States of America (<B>LAS</B>-Harry Reid Intl.)",
+    "lastSearchName": "Las Vegas, NV (LAS-Harry Reid Intl.)"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "5456204"
+   },
+   "coordinates": {
+    "lat": "36.085393",
+    "long": "-115.150098"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LAS",
+     "airportId": "5456204",
+     "metrocode": "LAS",
+     "multicity": "178276"
+    }
+   },
+   "isMinorAirport": "false"
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "2",
+   "gaiaId": "2008",
+   "type": "CITY",
+   "regionNames": {
+    "fullName": "Las Vegas, Nevada, United States of America",
+    "shortName": "Las Vegas",
+    "displayName": "<B>Las</B> <B>Vegas</B>, Nevada, United States of America",
+    "lastSearchName": "Las Vegas"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "2008"
+   },
+   "coordinates": {
+    "lat": "36.17006",
+    "long": "-115.141376"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LAS",
+     "airportId": "6139100",
+     "metrocode": "LAS",
+     "multicity": "178276"
+    }
+   },
+   "winnerReasoning": "EXACT_MATCH"
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "3",
+   "gaiaId": "6139100",
+   "type": "METROCODE",
+   "regionNames": {
+    "fullName": "Las Vegas, NV, United States of America (LAS-All Airports)",
+    "shortName": "Las Vegas, NV (LAS-All Airports)",
+    "displayName": "<B>Las</B> <B>Vegas</B>, NV, United States of America (<B>LAS</B>-All Airports)",
+    "lastSearchName": "Las Vegas, NV (LAS-All Airports)"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "6139100"
+   },
+   "coordinates": {
+    "lat": "35.94539741516997",
+    "long": "-115.01052615942541"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LAS",
+     "airportId": "6139100",
+     "metrocode": "LAS",
+     "multicity": "178276"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "4",
+   "gaiaId": "800047",
+   "type": "NEIGHBORHOOD",
+   "regionNames": {
+    "fullName": "Downtown Las Vegas, Las Vegas, Nevada, United States of America",
+    "shortName": "Downtown Las Vegas",
+    "displayName": "Downtown <B>Las</B> <B>Vegas</B>, <B>Las</B> <B>Vegas</B>, Nevada, United States of America",
+    "lastSearchName": "Downtown Las Vegas"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "800047"
+   },
+   "coordinates": {
+    "lat": "36.17046",
+    "long": "-115.14349"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LAS",
+     "airportId": "6139100",
+     "metrocode": "LAS",
+     "multicity": "178276"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "5",
+   "gaiaId": "501473",
+   "type": "POI",
+   "regionNames": {
+    "fullName": "Las Vegas Convention Center, Las Vegas, Nevada, United States of America",
+    "shortName": "Las Vegas Convention Center",
+    "displayName": "<B>Las</B> <B>Vegas</B> Convention Center, <B>Las</B> <B>Vegas</B>, Nevada, United States of America",
+    "lastSearchName": "Las Vegas Convention Center"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "501473"
+   },
+   "coordinates": {
+    "lat": "36.131295",
+    "long": "-115.152151"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LAS",
+     "airportId": "6139100",
+     "metrocode": "LAS",
+     "multicity": "178276"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "6",
+   "gaiaId": "8605",
+   "type": "CITY",
+   "regionNames": {
+    "fullName": "Las Vegas, New Mexico, United States of America",
+    "shortName": "Las Vegas",
+    "displayName": "<B>Las</B> <B>Vegas</B>, New Mexico, United States of America",
+    "lastSearchName": "Las Vegas"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "8605"
+   },
+   "coordinates": {
+    "lat": "35.594215",
+    "long": "-105.222801"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "SAF",
+     "airportId": "4604243",
+     "multicity": "180028"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "7",
+   "gaiaId": "6340864",
+   "type": "POI",
+   "regionNames": {
+    "fullName": "Fremont Street, Las Vegas, Nevada, United States of America",
+    "shortName": "Fremont Street",
+    "displayName": "Fremont Street, <B>Las</B> <B>Vegas</B>, Nevada, United States of America",
+    "lastSearchName": "Fremont Street"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "6340864"
+   },
+   "coordinates": {
+    "lat": "36.166301",
+    "long": "-115.133793"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LAS",
+     "airportId": "6139100",
+     "metrocode": "LAS",
+     "multicity": "178276"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "8",
+   "gaiaId": "731295316725170176",
+   "type": "POI",
+   "regionNames": {
+    "fullName": "Las Vegas Festival Grounds, Las Vegas, Nevada, United States of America",
+    "shortName": "Las Vegas Festival Grounds",
+    "displayName": "<B>Las</B> <B>Vegas</B> Festival Grounds, <B>Las</B> <B>Vegas</B>, Nevada, United States of America",
+    "lastSearchName": "Las Vegas Festival Grounds"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "731295316725170176"
+   },
+   "coordinates": {
+    "lat": "36.142539",
+    "long": "-115.160359"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LAS",
+     "airportId": "6139100",
+     "metrocode": "LAS",
+     "multicity": "178276"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "9",
+   "gaiaId": "6064929",
+   "type": "POI",
+   "regionNames": {
+    "fullName": "Las Vegas Motor Speedway, Las Vegas, Nevada, United States of America",
+    "shortName": "Las Vegas Motor Speedway",
+    "displayName": "<B>Las</B> <B>Vegas</B> Motor Speedway, <B>Las</B> <B>Vegas</B>, Nevada, United States of America",
+    "lastSearchName": "Las Vegas Motor Speedway"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "6064929"
+   },
+   "coordinates": {
+    "lat": "36.271616",
+    "long": "-115.01154"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LAS",
+     "airportId": "6139100",
+     "metrocode": "LAS",
+     "multicity": "178276"
+    }
+   }
+  }
+ ]
+}

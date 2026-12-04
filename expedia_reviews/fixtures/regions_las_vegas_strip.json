@@ -1,0 +1,140 @@
+{
+ "q": "Las Vegas Strip",
+ "rid": "52131a65-3933-460b-9c08-64a5621244ea",
+ "rc": "OK",
+ "sr": [
+  {
+   "@type": "gaiaRegionResult",
+   "index": "0",
+   "gaiaId": "800045",
+   "type": "NEIGHBORHOOD",
+   "regionNames": {
+    "fullName": "Las Vegas Strip, Las Vegas, Nevada, United States of America",
+    "shortName": "Las Vegas Strip",
+    "displayName": "<B>Las</B> <B>Vegas</B> <B>Strip</B>, <B>Las</B> <B>Vegas</B>, Nevada, United States of America",
+    "lastSearchName": "Las Vegas Strip"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "800045"
+   },
+   "coordinates": {
+    "lat": "36.114708",
+    "long": "-115.172852"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LAS",
+     "airportId": "6139100",
+     "metrocode": "LAS",
+     "multicity": "178276"
+    }
+   },
+   "winnerReasoning": "EXACT_MATCH"
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "1",
+   "gaiaId": "1015156121706778624",
+   "type": "POI",
+   "regionNames": {
+    "fullName": "Las Vegas Strip Circuit, Las Vegas, Nevada, United States of America",
+    "shortName": "Las Vegas Strip Circuit",
+    "displayName": "<B>Las</B> <B>Vegas</B> <B>Strip</B> Circuit, <B>Las</B> <B>Vegas</B>, Nevada, United States of America",
+    "lastSearchName": "Las Vegas Strip Circuit"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "1015156121706778624"
+   },
+   "coordinates": {
+    "lat": "36.10976178942961",
+    "long": "-115.16169961616515"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LAS",
+     "airportId": "6139100",
+     "metrocode": "LAS",
+     "multicity": "178276"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "2",
+   "gaiaId": "6159641",
+   "type": "POI",
+   "regionNames": {
+    "fullName": "Boulder Strip, Las Vegas, Nevada, United States of America",
+    "shortName": "Boulder Strip",
+    "displayName": "Boulder <B>Strip</B>, <B>Las</B> <B>Vegas</B>, Nevada, United States of America",
+    "lastSearchName": "Boulder Strip"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "6159641"
+   },
+   "coordinates": {
+    "lat": "36.11351884623419",
+    "long": "-115.06513058210294"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LAS",
+     "airportId": "6139100",
+     "metrocode": "LAS",
+     "multicity": "178276"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "3",
+   "gaiaId": "6126405",
+   "type": "POI",
+   "regionNames": {
+    "fullName": "Cotai Strip, Cotai, Macau SAR",
+    "shortName": "Cotai Strip",
+    "displayName": "Cotai <B>Strip</B>, Cotai, Macau SAR",
+    "lastSearchName": "Cotai Strip"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "6126405"
+   },
+   "coordinates": {
+    "lat": "22.146522",
+    "long": "113.563746"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "Macao SAR China",
+     "isoCode2": "MO",
+     "isoCode3": "MAC"
+    },
+    "airport": {
+     "airportCode": "MFM",
+     "airportId": "553248635976234910",
+     "metrocode": "MFM",
+     "multicity": "6054541"
+    }
+   }
+  }
+ ]
+}

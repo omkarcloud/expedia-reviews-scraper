@@ -1,0 +1,340 @@
+{
+ "q": "London",
+ "rid": "2bbe49ef-2a47-4024-abeb-6b919ddd72cd",
+ "rc": "OK",
+ "sr": [
+  {
+   "@type": "gaiaRegionResult",
+   "index": "0",
+   "gaiaId": "6195474",
+   "type": "NEIGHBORHOOD",
+   "regionNames": {
+    "fullName": "London City Centre, London, England, United Kingdom",
+    "shortName": "London City Centre",
+    "displayName": "<B>London</B> City Centre, <B>London</B>, England, United Kingdom",
+    "lastSearchName": "London City Centre"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "6195474"
+   },
+   "coordinates": {
+    "lat": "51.508362",
+    "long": "-0.129026"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United Kingdom",
+     "isoCode2": "GB",
+     "isoCode3": "GBR"
+    },
+    "airport": {
+     "airportCode": "LON",
+     "airportId": "6139104",
+     "metrocode": "LON",
+     "multicity": "178279"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "1",
+   "gaiaId": "5392460",
+   "type": "AIRPORT",
+   "regionNames": {
+    "fullName": "London, United Kingdom (LHR-Heathrow)",
+    "shortName": "London (LHR-Heathrow)",
+    "displayName": "<B>London</B>, United Kingdom (LHR-Heathrow)",
+    "lastSearchName": "London (LHR-Heathrow)"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "5392460"
+   },
+   "coordinates": {
+    "lat": "51.470878",
+    "long": "-0.449753"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United Kingdom",
+     "isoCode2": "GB",
+     "isoCode3": "GBR"
+    },
+    "airport": {
+     "airportCode": "LHR",
+     "airportId": "5392460",
+     "metrocode": "LON",
+     "multicity": "178279"
+    }
+   },
+   "isMinorAirport": "false"
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "2",
+   "gaiaId": "2114",
+   "type": "CITY",
+   "regionNames": {
+    "fullName": "London, England, United Kingdom",
+    "shortName": "London",
+    "displayName": "<B>London</B>, England, United Kingdom",
+    "lastSearchName": "London"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "2114"
+   },
+   "coordinates": {
+    "lat": "51.50746",
+    "long": "-0.127673"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United Kingdom",
+     "isoCode2": "GB",
+     "isoCode3": "GBR"
+    },
+    "airport": {
+     "airportCode": "LON",
+     "airportId": "6139104",
+     "metrocode": "LON",
+     "multicity": "178279"
+    }
+   },
+   "winnerReasoning": "EXACT_MATCH"
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "3",
+   "gaiaId": "6139104",
+   "type": "METROCODE",
+   "regionNames": {
+    "fullName": "London, United Kingdom (LON-All Airports)",
+    "shortName": "London (LON-All Airports)",
+    "displayName": "<B>London</B>, United Kingdom (LON-All Airports)",
+    "lastSearchName": "London (LON-All Airports)"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "6139104"
+   },
+   "coordinates": {
+    "lat": "51.54783319395783",
+    "long": "0.021250695442023394"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United Kingdom",
+     "isoCode2": "GB",
+     "isoCode3": "GBR"
+    },
+    "airport": {
+     "airportCode": "LON",
+     "airportId": "6139104",
+     "metrocode": "LON",
+     "multicity": "178279"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "4",
+   "gaiaId": "5719884",
+   "type": "AIRPORT",
+   "regionNames": {
+    "fullName": "London, United Kingdom (LGW-Gatwick)",
+    "shortName": "London (LGW-Gatwick)",
+    "displayName": "<B>London</B>, United Kingdom (LGW-Gatwick)",
+    "lastSearchName": "London (LGW-Gatwick)"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "5719884"
+   },
+   "coordinates": {
+    "lat": "51.156026",
+    "long": "-0.16458"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United Kingdom",
+     "isoCode2": "GB",
+     "isoCode3": "GBR"
+    },
+    "airport": {
+     "airportCode": "LGW",
+     "airportId": "5719884",
+     "metrocode": "LON",
+     "multicity": "178279"
+    }
+   },
+   "isMinorAirport": "false"
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "5",
+   "gaiaId": "6057873",
+   "type": "CITY",
+   "regionNames": {
+    "fullName": "London, Ontario, Canada",
+    "shortName": "London",
+    "displayName": "<B>London</B>, Ontario, Canada",
+    "lastSearchName": "London"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "6057873"
+   },
+   "coordinates": {
+    "lat": "42.98695",
+    "long": "-81.243179"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "Canada",
+     "isoCode2": "CA",
+     "isoCode3": "CAN"
+    },
+    "airport": {
+     "airportCode": "YXU",
+     "airportId": "5593177",
+     "multicity": "4127"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "6",
+   "gaiaId": "8557",
+   "type": "CITY",
+   "regionNames": {
+    "fullName": "London, Kentucky, United States of America",
+    "shortName": "London",
+    "displayName": "<B>London</B>, Kentucky, United States of America",
+    "lastSearchName": "London"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "8557"
+   },
+   "coordinates": {
+    "lat": "37.128979",
+    "long": "-84.083267"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United States",
+     "isoCode2": "US",
+     "isoCode3": "USA"
+    },
+    "airport": {
+     "airportCode": "LEX",
+     "airportId": "5784908",
+     "multicity": "603003"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "7",
+   "gaiaId": "508412",
+   "type": "POI",
+   "regionNames": {
+    "fullName": "London Bridge, London, England, United Kingdom",
+    "shortName": "London Bridge",
+    "displayName": "<B>London</B> Bridge, <B>London</B>, England, United Kingdom",
+    "lastSearchName": "London Bridge"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "508412"
+   },
+   "coordinates": {
+    "lat": "51.50787",
+    "long": "-0.08772"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United Kingdom",
+     "isoCode2": "GB",
+     "isoCode3": "GBR"
+    },
+    "airport": {
+     "airportCode": "LON",
+     "airportId": "6139104",
+     "metrocode": "LON",
+     "multicity": "178279"
+    }
+   }
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "8",
+   "gaiaId": "5849932",
+   "type": "AIRPORT",
+   "regionNames": {
+    "fullName": "London, United Kingdom (LCY-London City)",
+    "shortName": "London (LCY-London City)",
+    "displayName": "<B>London</B>, United Kingdom (LCY-<B>London</B> City)",
+    "lastSearchName": "London (LCY-London City)"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "5849932"
+   },
+   "coordinates": {
+    "lat": "51.503667",
+    "long": "0.049717"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United Kingdom",
+     "isoCode2": "GB",
+     "isoCode3": "GBR"
+    },
+    "airport": {
+     "airportCode": "LCY",
+     "airportId": "5849932",
+     "metrocode": "LON",
+     "multicity": "178279"
+    }
+   },
+   "isMinorAirport": "false"
+  },
+  {
+   "@type": "gaiaRegionResult",
+   "index": "9",
+   "gaiaId": "5133395",
+   "type": "AIRPORT",
+   "regionNames": {
+    "fullName": "London, United Kingdom (STN-Stansted)",
+    "shortName": "London (STN-Stansted)",
+    "displayName": "<B>London</B>, United Kingdom (STN-Stansted)",
+    "lastSearchName": "London (STN-Stansted)"
+   },
+   "essId": {
+    "sourceName": "GAI",
+    "sourceId": "5133395"
+   },
+   "coordinates": {
+    "lat": "51.889432",
+    "long": "0.262148"
+   },
+   "hierarchyInfo": {
+    "country": {
+     "name": "United Kingdom",
+     "isoCode2": "GB",
+     "isoCode3": "GBR"
+    },
+    "airport": {
+     "airportCode": "STN",
+     "airportId": "5133395",
+     "metrocode": "LON",
+     "multicity": "178279"
+    }
+   },
+   "isMinorAirport": "false"
+  }
+ ]
+}
